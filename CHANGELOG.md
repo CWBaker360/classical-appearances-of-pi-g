@@ -1,3 +1,10 @@
+## Repository maintenance — 2026-11-30 (no manuscript, result or licence changes)
+
+- Removed the committed Python bytecode under `scripts/__pycache__/` and added `.gitignore` (bytecode, LaTeX build artefacts, OS files). The previous manifest listed a `.gitignore` that had never been committed.
+- Added `.gitattributes` (`* -text`) so checkouts reproduce the committed bytes on every platform, matching the policy of `nseries-lean-verification`.
+- Preserved the previous `SHA256SUMS.txt` unchanged as `SHA256SUMS_historical_pre-2026-11-30.txt`. Generated a new active `SHA256SUMS.txt` over every tracked file except itself, hashing committed (index) bytes with `nseries-lean-verification/tools/make_sha256sums.py` (run unchanged).
+- `CITATION.cff` author set to the prospective convention "C. Wayne Baker". The manuscript byline is unchanged.
+
 ## Zenodo publication — 2026-11-10
 
 - The original July 5, 2026 manuscript (preprint-v1) was deposited on Zenodo.
